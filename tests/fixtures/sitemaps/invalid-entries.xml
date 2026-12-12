@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>/relative/path</loc></url>
+  <url><loc>https://other-site.example.org/houses</loc></url>
+  <url><loc>https://www.example.com/houses-for-sale-in-lahore</loc><lastmod>01/12/2026</lastmod></url>
+  <url><loc>https://www.example.com/flats-for-rent-in-karachi</loc><lastmod>2026-02-30</lastmod></url>
+  <url><loc>https://www.example.com/plots</loc><lastmod>2026-12-01T10:00:00</lastmod></url>
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/shops</loc><changefreq>sometimes</changefreq><priority>1.5</priority></url>
+  <url><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.example.com/future</loc><lastmod>2099-01-01</lastmod></url>
+  <url><loc>http://www.example.com/insecure</loc></url>
+</urlset>

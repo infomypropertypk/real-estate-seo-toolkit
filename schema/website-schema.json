@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.example.com/#website",
+  "url": "https://www.example.com/",
+  "name": "Example Property Portal",
+  "alternateName": "ExamplePortal",
+  "description": "Search houses, flats, plots and commercial property for sale and rent across Pakistan.",
+  "inLanguage": "en-PK",
+  "publisher": {
+    "@id": "https://www.example.com/#organization"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://www.example.com/search?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}

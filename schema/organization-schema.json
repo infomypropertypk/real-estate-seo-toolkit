@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.example.com/#organization",
+      "name": "Example Property Portal",
+      "legalName": "Example Property Portal (Private) Limited",
+      "url": "https://www.example.com/",
+      "logo": "https://www.example.com/images/logo-512.png",
+      "description": "A property portal for buying, selling and renting homes, plots and commercial property in Pakistan.",
+      "email": "info@example.com",
+      "telephone": "+92-42-0000000",
+      "foundingDate": "2020",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Pakistan"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Office 1, Example Plaza, Main Boulevard",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "postalCode": "54000",
+        "addressCountry": "PK"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "info@example.com",
+          "telephone": "+92-42-0000000",
+          "areaServed": "PK",
+          "availableLanguage": ["English", "Urdu"]
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/example",
+        "https://www.linkedin.com/company/example",
+        "https://www.youtube.com/@example"
+      ]
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://www.example.com/offices/lahore#agent",
+      "name": "Example Property Portal - Lahore Office",
+      "url": "https://www.example.com/offices/lahore",
+      "image": "https://www.example.com/images/offices/lahore.jpg",
+      "telephone": "+92-42-0000001",
+      "email": "lahore@example.com",
+      "parentOrganization": {
+        "@id": "https://www.example.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Office 1, Example Plaza, Main Boulevard",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "postalCode": "54000",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.5204,
+        "longitude": 74.3587
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Monday",
+            "https://schema.org/Tuesday",
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday",
+            "https://schema.org/Friday",
+            "https://schema.org/Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "19:00"
+        }
+      ],
+      "areaServed": [
+        { "@type": "City", "name": "Lahore" },
+        { "@type": "City", "name": "Sheikhupura" }
+      ],
+      "knowsLanguage": ["en", "ur"]
+    }
+  ]
+}

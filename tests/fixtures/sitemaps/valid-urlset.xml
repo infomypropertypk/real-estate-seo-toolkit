@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.example.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.example.com/properties-for-sale-in-lahore</loc>
+    <lastmod>2026-11-28T09:30:00+05:00</lastmod>
+    <image:image>
+      <image:loc>https://www.example.com/images/lahore.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.example.com/houses-for-sale-in-dha-lahore?page=2&amp;sort=new</loc>
+    <lastmod>2026-11</lastmod>
+  </url>
+  <!-- a comment is fine -->
+  <url>
+    <loc><![CDATA[https://www.example.com/plots-for-sale-in-bahria-town-lahore]]></loc>
+    <lastmod>2026-11-20T08:15:30.45Z</lastmod>
+  </url>
+</urlset>

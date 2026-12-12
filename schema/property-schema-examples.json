@@ -1,0 +1,209 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateListing",
+    "@id": "https://www.example.com/property/3-bed-apartment-for-sale-gulberg-lahore-10452#listing",
+    "url": "https://www.example.com/property/3-bed-apartment-for-sale-gulberg-lahore-10452",
+    "name": "3 Bed Apartment for Sale in Gulberg III, Lahore",
+    "description": "Corner 3 bedroom apartment on the 7th floor with two covered parking spaces, backup power and lift access, close to MM Alam Road.",
+    "datePosted": "2026-11-20",
+    "image": [
+      "https://www.example.com/images/listings/10452/lounge-1200x800.webp",
+      "https://www.example.com/images/listings/10452/kitchen-1200x800.webp",
+      "https://www.example.com/images/listings/10452/master-bedroom-1200x800.webp"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": 38500000,
+      "priceCurrency": "PKR",
+      "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+      "url": "https://www.example.com/property/3-bed-apartment-for-sale-gulberg-lahore-10452",
+      "seller": {
+        "@type": "RealEstateAgent",
+        "name": "Example Realty Gulberg",
+        "url": "https://www.example.com/agents/example-realty-gulberg",
+        "telephone": "+92-42-0000002"
+      }
+    },
+    "mainEntity": {
+      "@type": "Apartment",
+      "name": "3 Bed Apartment, Example Heights, Gulberg III",
+      "numberOfRooms": 5,
+      "numberOfBedrooms": 3,
+      "numberOfBathroomsTotal": 3,
+      "floorLevel": "7",
+      "yearBuilt": 2021,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 1850,
+        "unitCode": "FTK",
+        "unitText": "sq ft"
+      },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Lift", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Covered parking", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Backup generator", "value": true }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Example Heights, Block C3, Gulberg III",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.5112,
+        "longitude": 74.3446
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateListing",
+    "@id": "https://www.example.com/property/10-marla-house-for-rent-bahria-town-rawalpindi-20817#listing",
+    "url": "https://www.example.com/property/10-marla-house-for-rent-bahria-town-rawalpindi-20817",
+    "name": "10 Marla House for Rent in Bahria Town Phase 4, Rawalpindi",
+    "description": "Double storey 10 marla house with 4 bedrooms, servant quarter and a small lawn, available for family rental from January.",
+    "datePosted": "2026-12-02",
+    "image": "https://www.example.com/images/listings/20817/front-1200x800.webp",
+    "leaseLength": {
+      "@type": "QuantitativeValue",
+      "value": 12,
+      "unitCode": "MON",
+      "unitText": "months"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "PKR",
+      "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 185000,
+        "priceCurrency": "PKR",
+        "unitCode": "MON",
+        "unitText": "per month"
+      }
+    },
+    "mainEntity": {
+      "@type": "SingleFamilyResidence",
+      "name": "10 Marla House, Bahria Town Phase 4",
+      "numberOfRooms": 7,
+      "numberOfBedrooms": 4,
+      "numberOfBathroomsTotal": 5,
+      "petsAllowed": false,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 2250,
+        "unitCode": "FTK",
+        "unitText": "sq ft"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Plot size",
+          "value": 10,
+          "unitText": "marla"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Street 12, Bahria Town Phase 4",
+        "addressLocality": "Rawalpindi",
+        "addressRegion": "Punjab",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.5269,
+        "longitude": 73.1007
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateListing",
+    "@id": "https://www.example.com/property/1-kanal-residential-plot-for-sale-dha-phase-9-prism-lahore-31120#listing",
+    "url": "https://www.example.com/property/1-kanal-residential-plot-for-sale-dha-phase-9-prism-lahore-31120",
+    "name": "1 Kanal Residential Plot for Sale in DHA Phase 9 Prism, Lahore",
+    "description": "Possession-ready 1 kanal residential plot near the main boulevard, all dues clear.",
+    "datePosted": "2026-11-28",
+    "image": "https://www.example.com/images/listings/31120/plot-1200x800.webp",
+    "offers": {
+      "@type": "Offer",
+      "price": 52000000,
+      "priceCurrency": "PKR",
+      "businessFunction": "http://purl.org/goodrelations/v1#Sell"
+    },
+    "mainEntity": {
+      "@type": "Place",
+      "name": "1 Kanal Residential Plot, DHA Phase 9 Prism",
+      "additionalProperty": [
+        { "@type": "PropertyValue", "name": "Plot size", "value": 1, "unitText": "kanal" },
+        { "@type": "PropertyValue", "name": "Plot type", "value": "Residential" },
+        { "@type": "PropertyValue", "name": "Possession", "value": "Available" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Block J, DHA Phase 9 Prism",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.4697,
+        "longitude": 74.4728
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://www.example.com/houses-for-sale-in-dha-lahore#page",
+    "url": "https://www.example.com/houses-for-sale-in-dha-lahore",
+    "name": "Houses for Sale in DHA Lahore",
+    "description": "Houses for sale in DHA Lahore with prices, sizes and photos from verified agents.",
+    "about": {
+      "@type": "Place",
+      "name": "DHA Lahore",
+      "containedInPlace": {
+        "@type": "City",
+        "name": "Lahore"
+      }
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": 3,
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://www.example.com/property/1-kanal-house-for-sale-dha-phase-5-lahore-40211",
+          "name": "1 Kanal House for Sale in DHA Phase 5"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://www.example.com/property/10-marla-house-for-sale-dha-phase-6-lahore-40198",
+          "name": "10 Marla House for Sale in DHA Phase 6"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://www.example.com/property/5-marla-house-for-sale-dha-9-town-lahore-40177",
+          "name": "5 Marla House for Sale in DHA 9 Town"
+        }
+      ]
+    },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.example.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Lahore", "item": "https://www.example.com/properties-for-sale-in-lahore" },
+        { "@type": "ListItem", "position": 3, "name": "Houses for Sale in DHA Lahore" }
+      ]
+    }
+  }
+]
